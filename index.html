@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2f5fd">
+  <meta name="theme-color" content="#ffffff">
   <meta name="page-type" content="service">
   <meta name="site-kind" content="other">
   <meta name="robots" content="noindex">
@@ -11,7 +11,7 @@
   <title>공우빈 | QA 포트폴리오</title>
   <link rel="icon" href="assets/woobin-icon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/woobin-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="portfolio.css?v=3">
+  <link rel="stylesheet" href="portfolio.css?v=4">
   <script src="portfolio.js" defer></script>
 </head>
 <body id="top">
@@ -35,42 +35,44 @@
     <section class="profile-intro" id="profile" aria-labelledby="profile-title">
       <div class="wrap profile-grid">
         <img class="profile-photo" src="assets/profile-hq.webp" alt="공우빈 프로필 사진" width="780" height="973" fetchpriority="high" data-enter>
-        <div class="profile-content">
-          <div class="profile-summary" data-enter>
-            <h1 id="profile-title">공우빈</h1>
-            <p class="profile-role">커넥티드카 QA 엔지니어 · QA 파트 리더</p>
-            <p class="profile-description">Kia One App의 한국·유럽 Android/iOS 버전을 검증합니다. 차량과 앱의 검증 조건을 구체화하고, 재현 과정과 결과를 다음 검증에도 활용할 수 있도록 기록합니다.</p>
-          </div>
-          <div class="profile-career" data-enter>
-            <h2>경력</h2>
-            <div class="timeline">
-              <article>
-                <p class="period">2024.04–현재 · 폴리엇</p>
+        <div class="profile-summary" data-enter>
+          <h1 id="profile-title">공우빈</h1>
+          <p class="profile-role">커넥티드카 QA 엔지니어 <span>QA 파트 리더</span></p>
+        </div>
+        <p class="profile-description" data-enter>Kia One App의 한국·유럽 Android/iOS 버전을 검증합니다. 차량과 앱의 검증 조건을 구체화하고, 재현 과정과 결과를 다음 검증에도 활용할 수 있도록 기록합니다.</p>
+        <div class="profile-career" data-enter>
+          <h2>경력</h2>
+          <div class="timeline">
+            <article>
+              <div class="career-meta"><strong>폴리엇</strong><p class="period">2024.04–현재</p></div>
+              <div class="career-details">
                 <h3>커넥티드카 앱 QA</h3>
                 <p>기능·회귀 테스트, 고객 이슈 재현 및 수정 후 재검증, 독일 현지 실차 검증을 수행했습니다.</p>
                 <p><strong>2025.05–현재 · QA 파트 리더</strong>로 검증 일정, 업무 배정, 우선순위와 재검증 범위를 조율합니다.</p>
-              </article>
-              <article>
-                <p class="period">2021.07–2023.06 · 시터스</p>
+              </div>
+            </article>
+            <article>
+              <div class="career-meta"><strong>시터스</strong><p class="period">2021.07–2023.06</p></div>
+              <div class="career-details">
                 <h3>Android 내비게이션 개발·QC</h3>
                 <p>타타대우 상용차 순정 내비게이션을 Java로 개발·유지보수하고, 테스트 기능 개발과 실차 검증을 수행했습니다.</p>
-              </article>
-            </div>
+              </div>
+            </article>
           </div>
-          <dl class="skills" data-reveal>
-            <div><dt>QA · 개발</dt><dd>Charles Proxy, TC 작성·수행, Java, Python</dd></div>
-            <div><dt>협업 · 운영</dt><dd>Jira, Google Sheets, Slack, Figma, Git</dd></div>
-            <div><dt>생성형 AI</dt><dd>GPT, Codex</dd></div>
-          </dl>
-          <div class="profile-actions" data-enter>
-            <a class="button" href="#connected">대표 QA 사례 보기</a>
-            <a class="text-link" href="#tools">직접 만든 도구 보기</a>
-          </div>
+        </div>
+        <dl class="skills" data-reveal>
+          <div><dt>QA · 개발</dt><dd>Charles Proxy, TC 작성·수행, Java, Python</dd></div>
+          <div><dt>협업 · 운영</dt><dd>Jira, Google Sheets, Slack, Figma, Git</dd></div>
+          <div><dt>생성형 AI</dt><dd>GPT, Codex</dd></div>
+        </dl>
+        <div class="profile-actions" data-enter>
+          <a class="button" href="#connected">대표 QA 사례 보기</a>
+          <a class="text-link" href="#tools">직접 만든 도구 보기</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-white feature-case" id="connected" aria-labelledby="connected-title">
+    <section class="section section-white" id="connected" aria-labelledby="connected-title">
       <div class="wrap">
         <div class="section-head connected-head" data-reveal>
           <div>
@@ -258,7 +260,7 @@
             <h3>TC 수행 기록</h3>
             <p>2026년 11월 10일 한국 시간 기준으로 시트 5개의 수행 기록을 집계했습니다. 본인 건수는 Tester를 기준으로 구분했습니다.</p>
           </div>
-          <dl class="metrics metrics-on-dark">
+          <dl class="metrics">
             <div><dt>시트 5개 합계</dt><dd>520<small>건</small></dd></div>
             <div><dt>공우빈 수행 TC</dt><dd>91<small>건</small></dd></div>
           </dl>
@@ -268,7 +270,7 @@
     <section class="section section-white" id="android" aria-labelledby="android-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
-            <h2 id="android-title">상용차 순정 내비게이션</h2>
+          <h2 id="android-title">상용차 순정 내비게이션</h2>
           <p class="lead">시터스에서 타타대우 상용차 순정 내비게이션의 Java 기반 Android 기능을 개발·유지보수하고, QC와 실차 검증을 수행했습니다.</p>
         </div>
         <p class="visual-hint">화면을 누르면 원본 크기로 볼 수 있습니다.</p>
