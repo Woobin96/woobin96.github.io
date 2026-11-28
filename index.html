@@ -13,7 +13,7 @@
   <title>공우빈 | QA 포트폴리오</title>
   <link rel="icon" href="assets/woobin-icon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/woobin-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="portfolio.css?v=4">
+  <link rel="stylesheet" href="portfolio.css?v=5">
   <script src="portfolio.js" defer></script>
 </head>
 
@@ -91,10 +91,10 @@
       </div>
     </section>
 
-    <section class="section section-white" id="connected" aria-labelledby="connected-title">
+    <section class="section section-dark" id="connected" aria-labelledby="connected-title">
       <div class="wrap">
-        <div class="section-head connected-head" data-reveal>
-          <div>
+        <div class="section-head project-lead" data-reveal>
+          <div class="project-copy">
             <p class="case-label">대표 QA 사례</p>
             <h2 id="connected-title">Kia One App</h2>
             <p class="lead">한국·유럽 Android/iOS에서 차량 연결, 앱 동작, 고객 이슈를 검증했습니다.</p>
@@ -107,14 +107,13 @@
               <li>위젯·워치</li>
             </ul>
           </div>
-          <figure class="app-preview">
+          <figure class="project-figure app-preview">
             <figcaption><a href="https://play.google.com/store/apps/details?hl=en-IE&amp;id=com.kia.oneapp.eu">공식 앱
                 이미지</a></figcaption>
             <a class="visual-link" href="assets/kia-app-960.png" target="_blank" rel="noopener"
-              aria-label="Kia One App의 차량 상태 화면과 안전 운전 리포트 화면 크게 보기 (새 탭)">
-              <img src="assets/kia-app-960.png" alt="Kia One App의 차량 상태 화면과 안전 운전 리포트 화면" width="2184" height="1920"
-                loading="lazy" srcset="assets/kia-app-960.png 960w, assets/kia-app-960.png 2184w"
-                sizes="(max-width: 375px) calc(100vw - 68px), 306px">
+              aria-label="Kia One App 공식 소개 이미지 크게 보기 (새 탭)">
+              <img src="assets/kia-app-960.png" alt="기아 로고와 Movement that inspires 문구가 있는 Kia One App 공식 소개 이미지"
+                width="1633" height="1720" loading="lazy">
             </a>
           </figure>
         </div>
@@ -433,20 +432,22 @@
         </div>
       </div>
     </section>
-    <section class="section section-white" id="android" aria-labelledby="android-title">
+    <section class="section section-dark" id="android" aria-labelledby="android-title">
       <div class="wrap">
-        <div class="section-head" data-reveal>
-          <h2 id="android-title">상용차 순정 내비게이션</h2>
-          <p class="lead">시터스에서 타타대우 상용차 순정 내비게이션의 Java 기반 Android 기능을 개발·유지보수하고, QC와 실차 검증을 수행했습니다.</p>
+        <div class="section-head project-lead project-lead-reverse" data-reveal>
+          <div class="project-copy">
+            <h2 id="android-title">상용차 순정 내비게이션</h2>
+            <p class="lead">시터스에서 타타대우 상용차 순정 내비게이션의 Java 기반 Android 기능을 개발·유지보수하고, QC와 실차 검증을 수행했습니다.</p>
+          </div>
+          <figure class="project-figure shot navigation-shot" data-moment>
+            <figcaption class="visual-hint">화면을 누르면 원본 크기로 볼 수 있습니다.</figcaption>
+            <a class="visual-link" href="assets/navigation-hq.png" target="_blank" rel="noopener"
+              aria-label="상용차 내비게이션의 검색 메뉴와 주행 경로안내 화면 크게 보기 (새 탭)">
+              <img src="assets/navigation-hq.png" alt="상용차 내비게이션의 검색 메뉴와 주행 경로안내 화면" width="954" height="286"
+                loading="lazy">
+            </a>
+          </figure>
         </div>
-        <p class="visual-hint">화면을 누르면 원본 크기로 볼 수 있습니다.</p>
-        <figure class="shot navigation-shot" data-moment>
-          <a class="visual-link" href="assets/navigation-hq.png" target="_blank" rel="noopener"
-            aria-label="상용차 내비게이션의 검색 메뉴와 주행 경로안내 화면 크게 보기 (새 탭)">
-            <img src="assets/navigation-hq.png" alt="상용차 내비게이션의 검색 메뉴와 주행 경로안내 화면" width="2248" height="648"
-              loading="lazy">
-          </a>
-        </figure>
         <div class="two-col android-summary">
           <article>
             <h3>개발 및 유지보수</h3>
@@ -468,7 +469,7 @@
               <figure class="shot inline-shot">
                 <a class="visual-link" href="assets/navigation-map-hq.png" target="_blank" rel="noopener"
                   aria-label="내비게이션 지도 화면 크게 보기 (새 탭)">
-                  <img src="assets/navigation-map-hq.png" alt="내비게이션 지도 화면" width="1094" height="638" loading="lazy">
+                  <img src="assets/navigation-map-hq.png" alt="내비게이션 지도 화면" width="386" height="226" loading="lazy">
                 </a>
               </figure>
             </article>
@@ -478,7 +479,7 @@
               <figure class="shot inline-shot">
                 <a class="visual-link" href="assets/navigation-device-hq.png" target="_blank" rel="noopener"
                   aria-label="“정상적인 단말이 아닙니다” 안내 화면 크게 보기 (새 탭)">
-                  <img src="assets/navigation-device-hq.png" alt="“정상적인 단말이 아닙니다” 안내 화면" width="1092" height="638"
+                  <img src="assets/navigation-device-hq.png" alt="“정상적인 단말이 아닙니다” 안내 화면" width="382" height="224"
                     loading="lazy">
                 </a>
               </figure>
@@ -500,14 +501,14 @@
                 <figure class="shot inline-shot">
                   <a class="visual-link" href="assets/speed-timer-hq.png" target="_blank" rel="noopener"
                     aria-label="구간단속 잔여 시간 7분 3초가 표시된 경로안내 화면 크게 보기 (새 탭)">
-                    <img src="assets/speed-timer-hq.png" alt="구간단속 잔여 시간 7분 3초가 표시된 경로안내 화면" width="726" height="450"
+                    <img src="assets/speed-timer-hq.png" alt="구간단속 잔여 시간 7분 3초가 표시된 경로안내 화면" width="1757" height="1037"
                       loading="lazy">
                   </a>
                 </figure>
                 <figure class="shot inline-shot">
                   <a class="visual-link" href="assets/speed-timer-expired-hq.png" target="_blank" rel="noopener"
                     aria-label="구간단속 시간 초과가 표시된 경로안내 화면 크게 보기 (새 탭)">
-                    <img src="assets/speed-timer-expired-hq.png" alt="구간단속 시간 초과가 표시된 경로안내 화면" width="726" height="450"
+                    <img src="assets/speed-timer-expired-hq.png" alt="구간단속 시간 초과가 표시된 경로안내 화면" width="1765" height="1037"
                       loading="lazy">
                   </a>
                 </figure>
@@ -541,15 +542,15 @@
         </div>
       </div>
     </section>
-    <section class="section" id="tools" aria-labelledby="tools-title">
+    <section class="section section-white" id="tools" aria-labelledby="tools-title">
       <div class="wrap">
         <div class="section-head" data-reveal>
           <h2 id="tools-title">직접 만든 QA 업무 도구</h2>
           <p class="lead">결함 보고서 작성과 공수 산정에 쓰는 업무 기준을 Python 도구로 구현하고, 원본과 산출값을 대조했습니다.</p>
         </div>
 
-        <div class="two-col tool-grid">
-          <article class="detail-card tool-card" data-reveal aria-labelledby="report-title">
+        <article class="project-lead tool-card" data-reveal aria-labelledby="report-title">
+          <div class="project-copy">
             <p class="micro-head">Python · Excel 결함 데이터</p>
             <h3 id="report-title">EU Defect Report Maker</h3>
             <dl class="tool-details">
@@ -590,9 +591,18 @@
                 </tbody>
               </table>
             </div>
-          </article>
+          </div>
+          <figure class="project-figure shot tool-shot">
+            <a class="visual-link" href="assets/eu-defect-report-maker.png" target="_blank" rel="noopener"
+              aria-label="EU Defect Report Maker 실제 화면 크게 보기 (새 탭)">
+              <img src="assets/eu-defect-report-maker.png" alt="EU 대상 선택과 Test Result 표가 보이는 결함 보고서 도구의 초기 화면"
+                width="1536" height="1204" loading="lazy">
+            </a>
+          </figure>
+        </article>
 
-          <article class="detail-card tool-card" data-reveal aria-labelledby="effort-title">
+        <article class="project-lead project-lead-reverse tool-card" data-reveal aria-labelledby="effort-title">
+          <div class="project-copy">
             <p class="micro-head">Python GUI · QA 공수 산정</p>
             <h3 id="effort-title">QA PL 공수 계산기</h3>
             <dl class="tool-details">
@@ -618,8 +628,16 @@
               <p class="effort-result">6시간 40분</p>
               <p>400분 ÷ 480분(8시간) ≈ 0.83 M/D</p>
             </div>
-          </article>
-        </div>
+          </div>
+          <figure class="project-figure shot tool-shot tool-shot-compact">
+            <figcaption class="visual-hint">TC 공수 계산 화면 · 이미지의 MM은 내부 표기입니다.</figcaption>
+            <a class="visual-link" href="assets/qa-pl-tc-calculator.png" target="_blank" rel="noopener"
+              aria-label="QA PL 공수 계산기의 TC 계산 화면 크게 보기 (새 탭)">
+              <img src="assets/qa-pl-tc-calculator.png" alt="TC 수량과 건당 시간을 입력하고 총 공수를 확인하는 계산 영역"
+                width="506" height="641" loading="lazy">
+            </a>
+          </figure>
+        </article>
 
         <article class="subsection">
           <p class="micro-head">Google Apps Script</p>
