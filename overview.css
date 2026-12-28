@@ -93,7 +93,27 @@ section{padding:46px 0}.two{grid-template-columns:1fr}h2{margin-bottom:20px}foot
 .tool-preview{width:100%;height:210px;background:#27292e;border-radius:10px;display:flex;justify-content:center;overflow:hidden;margin-bottom:20px}
 .tool-preview img{max-width:100%;height:100%;object-fit:contain}
 .scope-note{font-size:13px}
-.issue-breakdown{margin:0 0 22px}
+.stats div:last-child b{color:var(--accent)}
+.impact-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center}
+.impact-layout h2{font-size:clamp(26px,2.5vw,34px);margin-bottom:16px}
+.impact-layout em{white-space:nowrap}
+.impact-facts{margin:0;padding:26px 8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:16px;border:1px solid var(--line);background:#1a1b1e;text-align:center}
+.impact-facts div+div{border-left:1px solid var(--line)}
+.impact-facts dt{font-size:14px;color:var(--soft)}
+.impact-facts dd{margin:6px 0 0;font:bold 32px/1.25 Arial,sans-serif}
+.impact-facts span{font-size:16px}
+#case-jira .scope-note{margin-top:16px}
+.issue-table tfoot{font-weight:700;color:var(--accent)}
+@media(max-width:900px){
+  .impact-layout{grid-template-columns:1fr;gap:14px}
+}
+@media(max-width:500px){
+  .impact-facts{padding:18px 0}
+  .impact-facts dt{font-size:12px}
+  .impact-facts dd{font-size:23px}
+  .impact-facts span{font-size:13px}
+  .impact-layout p{font-size:15px}
+}
 #connected article,#leadership article{text-wrap:pretty}
 #leadership h3{font-size:21px}
 @media(max-width:850px){
