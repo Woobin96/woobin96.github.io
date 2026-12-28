@@ -51,7 +51,11 @@ details p{padding-top:10px}
 .row p{flex:1}
 .row small{min-width:160px}
 .cert svg{width:32px;color:var(--accent)}
-.cert a{display:block;margin:0}
+.cert{display:flex;min-width:0}
+.cert a{display:flex;flex-direction:column;width:100%;margin:0}
+.cert span{margin-top:auto}
+.cert h3{overflow-wrap:anywhere}
+@media(min-width:851px) and (max-width:1100px){.cert{padding:20px}.cert h3{font-size:20px}.cert span{font-size:13px}}
 .cert span{display:block;color:var(--soft);font-weight:400}
 .cert b{font-size:16px}
 .cert .row{border:0;padding:0;align-items:center;justify-content:start;gap:14px}
