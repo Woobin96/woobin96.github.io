@@ -6,6 +6,20 @@ a:hover,summary:hover{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .wrap{width:min(1120px,90%);margin:auto}
 header{position:sticky;top:0;background:#101113f5;z-index:3;border-bottom:1px solid var(--line)}
+.reading-progress{
+  position:absolute;inset:auto 0 -1px;height:2px;pointer-events:none;
+  background:var(--accent);transform-origin:left;transform:scaleX(0);
+}
+@supports (animation-timeline:scroll(root block)){
+  .reading-progress{
+    animation:reading-progress auto linear both;
+    animation-timeline:scroll(root block);
+  }
+  @keyframes reading-progress{
+    from{transform:scaleX(0)}
+    to{transform:scaleX(1)}
+  }
+}
 nav,.links,.brand,.row,.actions,.badge,footer{display:flex;align-items:center;gap:24px}
 nav,footer,.row{justify-content:space-between}
 nav{height:68px;font-size:14px;font-weight:700}

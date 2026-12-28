@@ -15,7 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/woobin-mark.svg" sizes="any">
   <link rel="apple-touch-icon" href="assets/woobin-touch.png" sizes="180x180">
   
-  <link rel="stylesheet" href="overview.css?v=7">
+  <link rel="stylesheet" href="overview.css?v=8">
 </head>
 <body id="top">
 <header><nav class="wrap" aria-label="주요 메뉴">
@@ -30,7 +30,7 @@
   <a href="#contact" class="wide">연락처</a>
   <a class="contact" href="woobin-qa-resume.pdf?v=1228r2" download="공우빈_QA_이력서.pdf">이력서 ↓</a>
 </div>
-</nav></header>
+</nav><div class="reading-progress" aria-hidden="true"></div></header>
 <main class="wrap" id="main">
 <section class="hero" id="profile">
   <div class="intro">
@@ -685,6 +685,22 @@
   </div>
 </dialog>
 <script>
+// Follow the document, never a nested case dialog, on browsers without scroll timelines.
+if (!window.CSS?.supports('animation-timeline: scroll(root block)')) {
+  const bar = document.querySelector('.reading-progress');
+  const root = document.documentElement;
+  function updateProgress() {
+    const range = root.scrollHeight - root.clientHeight;
+    const value = range > 0 ? Math.max(0, Math.min(1, window.scrollY / range)) : 0;
+    bar.style.transform = 'scaleX(' + value + ')';
+  }
+  window.addEventListener('scroll', updateProgress, {passive: true});
+  window.addEventListener('resize', updateProgress);
+  window.addEventListener('pageshow', updateProgress);
+  if (window.ResizeObserver) new ResizeObserver(updateProgress).observe(document.body);
+  updateProgress();
+}
+
 // Count employed calendar months inclusively in Korea. Leadership overlaps QA.
 function experienceAt(year, month) {
   const since = (y,m) => Math.max(0,(year-y)*12+month-m+1);
