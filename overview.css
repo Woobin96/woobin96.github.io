@@ -77,3 +77,71 @@ h1{font-size:clamp(22px,6.85vw,38px);margin:clamp(26px,7vw,48px) 0 18px}
 section{padding:46px 0}.two{grid-template-columns:1fr}h2{margin-bottom:20px}footer{gap:14px}
 }
 @media print{header,.actions,footer a:last-child{display:none}body,article{background:white;color:black}p,.stats b,.stats div,small,.tag,em,.badge,.cert span{color:#333}section{padding:18px 0}article,.row{break-inside:avoid}.wrap{width:100%}}
+/* Detail views share the portfolio palette and keep the underlying page still. */
+button{font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer}
+.open-case,.dialog-bar button{display:inline-flex;align-items:center;gap:10px;min-height:44px;background:none;border:0;padding:0;font-size:14px;font-weight:700}
+.open-case{color:var(--accent);margin-top:14px;text-align:left}
+.open-case:hover,.dialog-bar button:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+.open-case svg{width:17px;flex:none}
+#tools article{display:flex;flex-direction:column;align-items:flex-start}
+#tools article p{margin-bottom:10px}
+#tools article button{margin-top:auto}
+html{scrollbar-gutter:stable}
+html:has(dialog[open]){overflow:hidden}
+dialog{padding:0;color:var(--ink);background:#17181b;width:min(810px,94vw);max-width:none;max-height:90vh;max-height:90dvh;border:1px solid #414247;border-radius:20px;box-shadow:0 22px 80px #0008;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#050608cc;backdrop-filter:blur(5px)}
+.dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 28px;border-bottom:1px solid var(--line);background:#1e1f23}
+.dialog-bar h2{font-size:21px;margin:0}
+.dialog-bar form{margin:0;flex:none}
+.dialog-bar button{color:#ddd;gap:6px;padding:0 8px}
+.dialog-bar button span{font:26px Arial;color:var(--accent)}
+.dialog-body{overflow:auto;overscroll-behavior:contain;padding:26px 28px 36px;font-size:15px;overflow-wrap:anywhere}
+.dialog-body:focus-visible{outline-offset:-3px}
+.dialog-body :is(article,.subsection,.count-band,.two-col,.section-head){margin:0 0 18px}
+.dialog-body article,.dialog-body .count-band,.dialog-body .proxy{padding:20px;background:#202125;border:1px solid var(--line);border-radius:13px}
+.dialog-body :is(h3,h4){margin:4px 0 12px;font-size:19px}
+.dialog-body h4{font-size:16px}
+.dialog-body .micro-head,.dialog-body dt,.dialog-body time{color:var(--accent);font-size:13px;font-weight:bold}
+.dialog-body time{display:block}
+.dialog-body p+p{margin-top:8px}
+.dialog-body ol{padding-left:21px;margin:14px 0 0}
+.dialog-body li{margin-top:10px}
+.dialog-body li::marker{color:var(--accent)}
+.dialog-body li>span,.dialog-body dd{display:block;margin:0;color:var(--soft)}
+.dialog-body dl>div+div{margin-top:10px}
+.dialog-body .metrics,.dialog-body .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dialog-body .two-col>article{margin:0}
+.dialog-body .metrics{margin:0 0 14px}
+.dialog-body .metrics div{margin:0;background:#27282c;padding:14px 18px;border-radius:12px}
+.metrics dd{font-size:30px;color:white;font-weight:bold}
+.metrics small{padding-left:4px;font-size:14px;color:var(--soft)}
+.dialog-body table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.dialog-body caption{text-align:left;font-weight:700;margin:20px 0 6px}
+.dialog-body th,.dialog-body td{text-align:right;border-bottom:1px solid var(--line);padding:9px 8px}
+.dialog-body tr>:first-child{text-align:left}
+.dialog-body thead{background:#26272b;color:var(--soft)}
+.issue-table th:first-child{width:60%}
+.issue-track{display:block;background:#303136;height:4px;margin-top:3px;border-radius:5px}
+.issue-bar{display:block;width:calc(var(--issue-share) * 1%);height:100%;background:var(--accent);border-radius:5px}
+.dialog-body figure{margin:20px 0 0;text-align:center}
+.dialog-body .visual-link{display:block;margin:0;cursor:zoom-in}
+.dialog-body img{display:block;margin:auto;max-width:100%;height:auto;border-radius:8px}
+.dialog-body figcaption{font-size:13px;color:var(--soft);margin-bottom:8px}
+.tool-example,.key-example{padding:16px 18px;background:#141517;border-radius:10px;margin-top:16px}
+.key-example code{display:block}
+.effort-result{font-size:25px;font-weight:bold;color:var(--accent)}
+@media(max-width:700px){
+  .dialog-body .two-col{grid-template-columns:1fr}
+  .dialog-bar{padding:7px 12px 7px 16px}
+  .dialog-bar h2{font-size:17px}
+  .dialog-body{padding:16px;font-size:14px}
+  .dialog-body article,.dialog-body .count-band,.dialog-body .proxy{padding:14px}
+  .dialog-body .metrics{gap:8px}
+  .dialog-body .metrics div{padding:10px}
+  .metrics dd{font-size:24px}
+  .dialog-body table,.dialog-body dt{font-size:12px}
+  .dialog-body th,.dialog-body td{padding:8px 4px}
+  .dialog-body .issue-table{font-size:13px}
+  .dialog-body .issue-table th:first-child{width:55%}
+}
