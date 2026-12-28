@@ -127,6 +127,19 @@ section{padding:46px 0}.two{grid-template-columns:1fr}h2{margin-bottom:20px}foot
   .stats b{font-size:25px}
   .identity span{font-size:12px}
 }
+@media(max-width:700px) and (max-height:690px){
+  .hero{display:flex;flex-direction:column;padding-top:14px}
+  .intro,.intro>div:not(.actions,.badges){display:contents}
+  .hero{position:relative}
+  .photo{top:13px;width:14%}
+  .hero h1{margin:9px 0;font-size:24px}
+  .hero .intro p:not(.identity){font-size:13px;line-height:1.55}
+  .hero .actions{margin-top:12px}
+  .hero .badges{order:1;margin:0 0 15px}
+  .hero .stats{padding:12px 0;margin-top:15px;row-gap:10px}
+  .hero .basis{padding-bottom:8px}
+}
+@media(max-width:360px){.badge{font-size:11px}}
 @media print{header,.actions,footer a:last-child{display:none}body,article{background:white;color:black}p,.stats b,.stats div,small,.tag,em,.badge,.cert span{color:#333}section{padding:18px 0}article,.row{break-inside:avoid}.wrap{width:100%}}
 /* Detail views share the portfolio palette and keep the underlying page still. */
 button{font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer}
