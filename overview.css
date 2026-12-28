@@ -11,31 +11,31 @@ nav,footer,.row{justify-content:space-between}
 nav{height:68px;font-size:14px;font-weight:700}
 .brand{gap:10px;font-size:19px}
 .brand svg{width:30px}
-.links{color:#d3d4d7;gap:30px}
+.links{color:#d3d4d7;gap:24px}
 .contact{border:1px solid #58595e;border-radius:24px;padding:6px 17px}
-section{padding:78px 0;border-bottom:1px solid var(--line)}
-.hero{padding:clamp(38px,5vw,72px) 0 0}
-.intro{display:grid;grid-template-columns:1fr 31%;gap:6%;align-items:center}
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+.hero{padding:clamp(28px,3.3vw,45px) 0 0}
+.intro{display:grid;grid-template-columns:1fr 26%;gap:7%;align-items:center}
 .photo{margin:0;position:relative}
-.photo img{width:100%;aspect-ratio: .93;display:block;object-fit:cover;object-position:center 24%;border-radius:18px}
+.photo img{width:100%;aspect-ratio: .88;display:block;object-fit:cover;object-position:center 24%;border-radius:18px}
 .photo:after{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 1px #ffffff24}
 small,.tag{font:600 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.09em;color:var(--accent)}
 h1,h2,h3,p{margin:0}
-h1{font-size:clamp(30px,4.25vw,54px);line-height:1.25;letter-spacing:-.07em;margin:17px 0 20px}
+h1{font-size:clamp(30px,4.25vw,54px);line-height:1.25;letter-spacing:-.07em;margin:14px 0 16px}
 em{font-style:normal;color:var(--accent)}
 p{color:var(--soft)}
-.intro p{font-size:17px;max-width:555px}
-.actions{gap:12px;flex-wrap:wrap;margin-top:26px}
+.intro p{font-size:17px;max-width:625px}
+.actions{gap:12px;flex-wrap:wrap;margin-top:21px}
 .btn{display:inline-flex;align-items:center;gap:18px;border:1px solid #49494e;padding:10px 19px;border-radius:9px;font-size:15px;font-weight:bold}
 .primary{background:var(--accent);color:#141414;border-color:transparent}
 .primary:hover{background:#ffa478;color:#111}
-.badges{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:21px}
+.badges{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:15px}
 .badge{gap:6px;color:#cdced3;font-size:13px;letter-spacing:-.02em}
 .badge svg{width:17px;color:var(--accent)}
-.stats{margin-top:44px;padding:30px 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
-.stats div{padding-left:14%;border-left:1px solid var(--line);font-size:14px;color:var(--soft)}
+.stats{margin-top:30px;padding:20px 0 15px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stats div{padding-left:10%;border-left:1px solid var(--line);font-size:14px;color:var(--soft)}
 .stats div:first-child{padding:0;border:none}
-.stats b{display:block;color:var(--ink);font:bold clamp(30px,3.5vw,46px)/1.25 Arial,sans-serif;letter-spacing:-.055em}
+.stats b{display:block;color:var(--ink);font:bold clamp(30px,3.25vw,42px)/1.25 Arial,sans-serif;letter-spacing:-.055em}
 .stats span{font-size:.48em;margin-left:5px}
 h2{font-size:clamp(28px,3vw,39px);letter-spacing:-.06em;line-height:1.35;margin:9px 0 30px}
 h3{font-size:22px;line-height:1.45;letter-spacing:-.05em;margin:12px 0}
@@ -64,21 +64,68 @@ details p{padding-top:10px}
 footer{padding:36px 0 50px;flex-wrap:wrap;font-size:14px}
 footer a:first-child{font-size:21px;font-weight:bold}
 @media(max-width:850px){
-.links{gap:16px}.grid:not(.two){grid-template-columns:1fr}.row:not(.cert .row){display:grid;gap:7px}
+.links{gap:14px}.links .wide{display:none}.grid:not(.two){grid-template-columns:1fr}.row:not(.cert .row){display:grid;gap:7px}
 article{padding:22px}.intro{gap:4%}.intro p{font-size:15px}
 }
 @media(max-width:700px){
-.links a:nth-child(2),.links a:nth-child(3){display:none}
+.links .wide{display:none}
 nav{gap:10px;height:60px;font-size:13px}.links{gap:13px}.contact{padding:4px 10px}
 .brand{font-size:16px;gap:6px}.brand svg{width:24px}
-.intro{display:block;position:relative}.photo{position:absolute;top:0;right:0;width:15%}.photo img{border-radius:10px;aspect-ratio:.84}
+.intro{display:block;position:relative}.photo{position:absolute;top:0;right:0;width:16%}.photo img{border-radius:10px;aspect-ratio:.84}
 .tag{display:block;font-size:10px;letter-spacing:.045em}
-h1{font-size:clamp(22px,6.85vw,38px);margin:clamp(26px,7vw,48px) 0 18px}
+h1{font-size:clamp(22px,6.85vw,38px);margin:13px 0 16px}
 .hero{padding-top:32px}.actions{margin-top:20px;gap:8px}.btn{font-size:14px;gap:9px;padding:9px 13px}
 .badges{gap:6px 14px;margin-top:16px}.badge{font-size:12px}
-.stats{grid-template-columns:1fr 1fr;row-gap:18px;margin-top:24px;padding:22px 0}
+.stats{grid-template-columns:1fr 1fr;row-gap:18px;margin-top:24px;padding:18px 0 14px}
 .stats div{font-size:12px;padding-left:16px}.stats div:nth-child(3){padding:0;border:none}
 section{padding:46px 0}.two{grid-template-columns:1fr}h2{margin-bottom:20px}footer{gap:14px}
+}
+/* Hiring overview */
+.identity{display:flex;align-items:center;gap:12px;color:var(--ink);font-weight:700}
+.identity span{color:var(--accent);font-size:15px;border-left:1px solid #58595e;padding-left:12px}
+.basis{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--soft);font-size:13px;padding-bottom:18px}
+.basis a{color:var(--accent)}
+#career .row>div{flex:1}
+.role{margin-top:8px}
+.role strong,.proposal strong{color:var(--accent)}
+.proposal{margin-top:18px;padding:16px 20px;border-left:3px solid var(--accent);background:#1a1b1e;display:flex;gap:16px;font-size:15px}
+.proposal strong{flex:none}
+.tool-preview{width:100%;height:210px;background:#27292e;border-radius:10px;display:flex;justify-content:center;overflow:hidden;margin-bottom:20px}
+.tool-preview img{max-width:100%;height:100%;object-fit:contain}
+.scope-note{font-size:13px}
+.issue-breakdown{margin:0 0 22px}
+#connected article,#leadership article{text-wrap:pretty}
+#leadership h3{font-size:21px}
+@media(max-width:850px){
+  #career .row{gap:6px}
+  .stats div{font-size:13px}
+  .basis{font-size:12px}
+}
+@media(max-width:700px){
+  .links{gap:12px}
+  .identity{display:block;width:81%}
+  .identity span{display:block;font-size:13px;padding:0;border:0}
+  .intro h1{font-size:clamp(25px,7.35vw,38px)}
+  .basis{display:block}
+  .basis a{display:block;margin-top:6px}
+  .basis span{font-size:11px}
+  .stats b{font-size:28px}
+  .proposal{display:block}
+  .proposal p{margin-top:7px}
+  .btn{padding:9px 11px;font-size:13px}
+  .hero{padding-top:25px}
+  .badge{font-size:12px}
+  .badge svg{flex:none}
+}
+@media(max-width:380px){
+  .links{gap:8px;font-size:12px}
+  .brand{font-size:14px;gap:4px}
+  .brand svg{width:19px}
+  .contact{padding:5px 6px}
+  .btn{font-size:12px;padding:10px 7px}
+  .stats div{font-size:11px}
+  .stats b{font-size:25px}
+  .identity span{font-size:12px}
 }
 @media print{header,.actions,footer a:last-child{display:none}body,article{background:white;color:black}p,.stats b,.stats div,small,.tag,em,.badge,.cert span{color:#333}section{padding:18px 0}article,.row{break-inside:avoid}.wrap{width:100%}}
 /* Detail views share the portfolio palette and keep the underlying page still. */
