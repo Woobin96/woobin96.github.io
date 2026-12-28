@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/woobin-icon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="assets/woobin-icon.png" sizes="180x180">
   
-  <link rel="stylesheet" href="overview.css?v=5">
+  <link rel="stylesheet" href="overview.css?v=6">
 </head>
 <body id="top">
 <header><nav class="wrap" aria-label="주요 메뉴">
@@ -26,7 +26,7 @@
   <a href="#ai">자동화</a>
   <a href="#credentials" class="wide">수료증</a>
   <a href="#contact" class="wide">연락처</a>
-  <a class="contact" href="woobin-qa-resume.pdf" download="공우빈_QA_이력서.pdf">이력서 ↓</a>
+  <a class="contact" href="woobin-qa-resume.pdf?v=2062" download="공우빈_QA_이력서.pdf">이력서 ↓</a>
 </div>
 </nav></header>
 <main class="wrap" id="main">
@@ -37,7 +37,7 @@
       <h1>Android 개발자에서<br><em>글로벌 앱 QA 리더로</em></h1>
       <p>상용차 내비게이션 개발 2년을 거쳐 Kia One App의 한국·유럽 QA를 이끕니다. 독일 현지에서 실차를 검증하고, 결함 보고서 작성 도구를 직접 만들었습니다.</p>
       <div class="actions">
-        <a class="btn primary" href="woobin-qa-resume.pdf" download="공우빈_QA_이력서.pdf">이력서 PDF 다운로드 ↓</a>
+        <a class="btn primary" href="woobin-qa-resume.pdf?v=2062" download="공우빈_QA_이력서.pdf">이력서 PDF 다운로드 ↓</a>
         <a class="btn" href="#connected">대표 사례 보기 ↓</a>
       </div>
       <div class="badges"><a class="badge" href="#credentials"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 2 4 .6.6 4L22 12l-2.4 3.4-.6 4-4 .6-3 2-3-2-4-.6-.6-4L2 12l2.4-3.4.6-4L9 4Z"/><path d="m8 12 3 3 5-6"/></svg>OpenAI · Claude Academy 3개 과정 수료 ↓</a></div>
@@ -46,14 +46,29 @@
   </div>
   <div class="stats" id="issues">
     <div><b data-duration="total">4<span>년</span> 9<span>개월</span></b>총 실무 경력</div>
+    <div><b data-duration="qa">2<span>년</span> 9<span>개월</span></b>커넥티드카 QA 경력</div>
     <div><b data-duration="lead">1<span>년</span> 8<span>개월</span></b>QA 파트 리더 경력</div>
-    <div><b>1,993<span>건</span></b>Jira 등록 이슈</div>
-    <div><b>280<span>건</span></b>그중 High · Highest</div>
+    <div><b>2,062<span>건</span></b>개인 Jira 이슈 등록</div>
   </div>
-  <div class="basis"><span><time id="as-of">2026.12</time> 기준 · 입사월 포함, 리더 기간은 QA 경력에 포함</span><a href="#connected">Jira 집계와 검증 사례 ↓</a></div>
+  <div class="basis"><span><time id="as-of">2026.12</time> 기준 · 입사월 포함, 리더 기간은 QA 경력에 포함</span><a href="#achievements">개인 등록 실적 보기 ↓</a></div>
+</section>
+<section id="achievements" aria-labelledby="impact-title">
+  <small>01 / QA ACTIVITY</small>
+  <div class="impact-layout">
+    <div>
+      <h2 id="impact-title">Jira에 직접 등록한 이슈 <em>2,062건</em></h2>
+      <p>한국과 유럽의 모바일 앱을 검증하며 차량 사양과 운영체제에 따라 달라지는 증상을 기록했습니다. 이슈를 등록할 때는 재현 조건, 기대 동작, 실제 결과를 구분해 개발팀과 공유했습니다.</p>
+      <button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-jira">이슈 등록 통계 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button>
+    </div>
+    <dl class="impact-facts">
+      <div><dt>집계 기간</dt><dd>994<span>일</span></dd></div>
+      <div><dt>월평균 등록</dt><dd><span>약</span> 63<span>건</span></dd></div>
+      <div><dt>중복 분류 비율</dt><dd>4.1<span>%</span></dd></div>
+    </dl>
+  </div>
 </section>
 <section id="career">
-  <small>01 / EXPERIENCE</small>
+  <small>02 / EXPERIENCE</small>
   <h2>경력</h2>
   <div class="row">
     <small>2024.04 — 현재</small>
@@ -69,7 +84,7 @@
   </div>
 </section>
 <section id="leadership">
-  <small>02 / LEADERSHIP</small>
+  <small>03 / LEADERSHIP</small>
   <h2>팀의 검증 우선순위를 정하는 방법</h2>
   <div class="grid">
     <article><small>01 &nbsp; 검증 계획</small><h3>변경점과 고객 제보를 먼저 확인합니다</h3><p>배포마다 바뀐 기능과 고객이 겪은 문제를 함께 봅니다. 브랜드별 지원 기능을 대조해 먼저 확인할 항목을 고릅니다.</p></article>
@@ -78,131 +93,100 @@
   </div>
   <aside class="proposal"><strong>개선 제안</strong><p>담당자마다 하위 메뉴를 확인하는 범위가 달라지는 문제를 줄이기 위해, 명세에 있는 2단계 화면의 버튼까지 확인하는 공통 체크리스트와 동일 차량 교차 검증을 제안합니다.</p></aside>
 </section>
-<section id="connected"><small>03 / QA CASES</small><h2>한국·유럽 앱 검증 사례</h2>
+<section id="connected"><small>04 / QA CASES</small><h2>한국·유럽 앱 검증 사례</h2>
 <div class="grid">
 <article><small>01 &nbsp; PUSH</small><h3>이전 차주에게 알림이<br>계속 도착했습니다</h3><p>팀과 함께 Android와 iOS의 동작을 대조했습니다. iOS에서만 재현된 증상을 기록하고, 수정 후 이전 차주에게 알림이 가지 않는 것을 확인했습니다.</p><details><summary>검증 일정 보기</summary><p>3월 13일 OS별 결과를 비교하고, 3월 18일 수정 버전에서 이전 차주에게 알림이 가지 않는 것을 팀과 함께 확인했습니다.</p></details></article>
 <article><small>02 &nbsp; API</small><h3>타이어 바람을 빼지 않고<br>경고를 확인했습니다</h3><p>실차에서 반복하기 어려운 저압 상태를 Charles Proxy로 만들었습니다. 차량 상태 응답만 바꿔 앱의 경고 표시를 비교했습니다.</p><details><summary>테스트 조건 보기</summary><p>Tire.PressureLow 값을 0으로 설정하면 경고가 꺼지고 1로 설정하면 켜지는지 확인했습니다.</p></details></article>
 <article><small>03 &nbsp; FIELD TEST</small><h3>독일 현지 차량에서<br>앱과 차량을 대조했습니다</h3><p>한국과 유럽의 검증 범위를 비교해 현지 차량이 필요한 항목을 추렸습니다. 독일에서 차량 상태가 앱에 제대로 반영되는지 확인했습니다.</p><details><summary>후속 검증 보기</summary><p>현지에서 확인한 차량 조건과 결과를 다음 검증 범위에 반영했습니다.</p></details></article>
-</div><button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-connected">검증 기록과 Jira 집계 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button></section>
-<section id="ai"><small>04 / AUTOMATION</small><h2>직접 만든 QA 업무 도구</h2>
+</div><button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-connected">검증 기록 상세 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button></section>
+<section id="ai"><small>05 / AUTOMATION</small><h2>직접 만든 QA 업무 도구</h2>
 <div class="grid two" id="tools">
 <article><div class="tool-preview"><img src="assets/eu-defect-report-maker.png" loading="lazy" alt="EU 결함 보고서 생성기의 필터와 집계표"></div><small>PYTHON / EXCEL</small><h3>EU 결함 보고서 생성기</h3><p>Excel에서 매번 결함을 분류하고 합산하던 작업을 자동화했습니다. 지역과 처리 상태를 선택하면 우선순위별 건수와 합계를 보고서로 출력합니다.</p><button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-report-title">보고서 예시 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button></article>
 <article><div class="tool-preview"><img src="assets/qa-pl-tc-calculator.png" loading="lazy" alt="공수 계산기의 입력 화면"></div><small>PYTHON / PLANNING</small><h3>QA 파트 공수 계산기</h3><p>테스트 수량과 건당 시간을 입력하면 총 작업 시간과 인일을 함께 계산합니다. 예를 들어 200건을 건당 2분씩 검증하면 6시간 40분, 8시간 기준 약 0.83인일입니다.</p><button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-effort-title">계산 화면 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button></article>
 <article><small>GOOGLE APPS SCRIPT</small><h3>테스트 수행 이력 자동 기록</h3><p>여러 시트의 검증 결과를 자동으로 모읍니다. 날짜·시트·테스트 ID·브랜드로 중복 기록을 걸러내고 담당자별 수행 건수를 집계합니다.</p><button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-tools">기록·집계 방식 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button></article>
 <article id="wb-office"><small>AI / 개인 프로토타입</small><h3>WB Office · Jira 초안 검수</h3><p>AI가 제안한 테스트 케이스와 이슈의 연결 후보를 사람이 대조합니다. 필수 값 누락과 중복을 확인하고 승인한 결과만 CSV로 내보내도록 설계했습니다.</p><button type="button" class="open-case" aria-haspopup="dialog" aria-controls="case-wb-office">샘플 검수 과정 보기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M2 7h16"/></svg></button></article>
 </div></section>
-<section id="credentials"><small>05 / AI EDUCATION</small><h2>AI 교육 및 수료 이력</h2>
+<section id="credentials"><small>06 / AI EDUCATION</small><h2>AI 교육 및 수료 이력</h2>
 <div class="grid">
 <article class="cert"><a href="https://oaiacademy.credential.net/a5164ec4-3c73-4917-80b8-583e40415eab#acc.TSscVhpD" target="_blank" rel="noopener noreferrer"><div class="row"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 2 4 .6.6 4L22 12l-2.4 3.4-.6 4-4 .6-3 2-3-2-4-.6-.6-4L2 12l2.4-3.4.6-4L9 4Z"/><path d="m8 12 3 3 5-6"/></svg><b>OpenAI Academy</b></div><h3>AI Leadership</h3><span>발급 2026.12.21 · 만료 2027.06.21</span><br>공식 인증 확인 ↗</a></article>
 <article class="cert"><a href="https://oaiacademy.credential.net/509096af-4a80-445a-a712-1a69307f2c79#acc.IOtLezcH" target="_blank" rel="noopener noreferrer"><div class="row"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 2 4 .6.6 4L22 12l-2.4 3.4-.6 4-4 .6-3 2-3-2-4-.6-.6-4L2 12l2.4-3.4.6-4L9 4Z"/><path d="m8 12 3 3 5-6"/></svg><b>OpenAI Academy</b></div><h3>AI Foundations</h3><span>발급 2026.12.21 · 만료 2027.06.21</span><br>공식 인증 확인 ↗</a></article>
 <article class="cert"><a href="https://academy.claude.com/verify/299b3639e9de98a76ee35b86c25c18d6" target="_blank" rel="noopener noreferrer"><div class="row"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 2 4 .6.6 4L22 12l-2.4 3.4-.6 4-4 .6-3 2-3-2-4-.6-.6-4L2 12l2.4-3.4.6-4L9 4Z"/><path d="m8 12 3 3 5-6"/></svg><b>Claude Academy</b></div><h3>AI Fluency: Framework and foundations</h3><span>발급 2026.12.21</span><br>공식 인증 확인 ↗</a></article></div></section>
-<section><small>06 / SKILLS</small><h2>업무별 기술과 도구</h2><p>모바일 검증　 Android · iOS · Charles Proxy · Jira<br>개발 및 자동화　 Java · Python · Google Apps Script · Git<br>AI 및 협업　 GPT · Codex · Google Sheets · Slack · Figma</p></section>
+<section><small>07 / SKILLS</small><h2>업무별 기술과 도구</h2><p>모바일 검증　 Android · iOS · Charles Proxy · Jira<br>개발 및 자동화　 Java · Python · Google Apps Script · Git<br>AI 및 협업　 GPT · Codex · Google Sheets · Slack · Figma</p></section>
 </main>
-<footer id="contact" class="wrap"><a href="mailto:hmy1219@naver.com">hmy1219@naver.com ↗</a><a href="tel:+821029365393">010-2936-5393</a><a href="https://github.com/Woobin96">GitHub ↗</a><a href="woobin-qa-resume.pdf" download="공우빈_QA_이력서.pdf">이력서 PDF ↓</a><a href="#top">맨 위로 ↑</a></footer>
+<footer id="contact" class="wrap"><a href="mailto:hmy1219@naver.com">hmy1219@naver.com ↗</a><a href="tel:+821029365393">010-2936-5393</a><a href="https://github.com/Woobin96">GitHub ↗</a><a href="woobin-qa-resume.pdf?v=2062" download="공우빈_QA_이력서.pdf">이력서 PDF ↓</a><a href="#top">맨 위로 ↑</a></footer>
 
-<dialog id="case-connected" aria-labelledby="label-connected" closedby="any">
+<dialog id="case-jira" aria-labelledby="label-jira" closedby="any">
   <div class="dialog-bar">
-    <h2 id="label-connected">검증 기록과 Jira 집계</h2>
+    <h2 id="label-jira">개인 Jira 이슈 등록 통계</h2>
     <form method="dialog"><button type="submit" autofocus>닫기 <span aria-hidden="true">×</span></button></form>
   </div>
   <div class="dialog-body" tabindex="0">
-    <div class="subsection issues">
-          <div>
-            
-            
-            <dl class="metrics">
-              <div>
-                <dt>전체 등록</dt>
-                <dd>1,993<small>건</small></dd>
-              </div>
-              <div>
-                <dt>High · Highest</dt>
-                <dd>280<small>건</small></dd>
-              </div>
-            </dl>
-            <p class="metric-note">High 206건과 Highest 74건을 합쳐 전체 등록 이슈의 14.0%입니다.</p>
-          </div>
-          <p class="scope-note">Jira에 등록된 이슈를 처리 상태와 관계없이 합산했습니다. 중복과 결함 아님으로 분류된 항목도 포함하며, 집계 기간과 개인·팀 구분은 원본 집계표에 표시되지 않았습니다.</p>
-<details class="issue-breakdown"><summary>처리 분류별 집계표</summary>
-<table class="issue-table">
-            <caption>처리 분류별 건수와 전체 비중</caption>
-            <thead>
-              <tr>
-                <th scope="col">처리 분류</th>
-                <th scope="col">건수</th>
-                <th scope="col">비중</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Done<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:28.3"></span></span></th>
-                <td>565</td>
-                <td>28.3%</td>
-              </tr>
-              <tr>
-                <th scope="row">Resolved<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:21.8"></span></span></th>
-                <td>435</td>
-                <td>21.8%</td>
-              </tr>
-              <tr>
-                <th scope="row">Closed<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:10.9"></span></span></th>
-                <td>217</td>
-                <td>10.9%</td>
-              </tr>
-              <tr>
-                <th scope="row">Not a Bug<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:10.5"></span></span></th>
-                <td>209</td>
-                <td>10.5%</td>
-              </tr>
-              <tr>
-                <th scope="row">Cannot Reproduce<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:8.6"></span></span></th>
-                <td>171</td>
-                <td>8.6%</td>
-              </tr>
-              <tr>
-                <th scope="row">Won’t Do<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:6.7"></span></span></th>
-                <td>133</td>
-                <td>6.7%</td>
-              </tr>
-              <tr>
-                <th scope="row">Duplicate<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:4.1"></span></span></th>
-                <td>81</td>
-                <td>4.1%</td>
-              </tr>
-              <tr>
-                <th scope="row">Will Do<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:1.9"></span></span></th>
-                <td>37</td>
-                <td>1.9%</td>
-              </tr>
-              <tr>
-                <th scope="row">Close SPEC<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:1.7"></span></span></th>
-                <td>34</td>
-                <td>1.7%</td>
-              </tr>
-              <tr>
-                <th scope="row">ETC<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:1.3"></span></span></th>
-                <td>26</td>
-                <td>1.3%</td>
-              </tr>
-              <tr>
-                <th scope="row">Other…<span class="issue-track" aria-hidden="true"><span class="issue-bar"
-                      style="--issue-share:4.3"></span></span></th>
-                <td>85</td>
-                <td>4.3%</td>
-              </tr>
-            </tbody>
-          </table></details>
-        </div><h3>Kia One App 검증 기록</h3><article class="case-feature" aria-labelledby="owner-push-title">
+    <dl class="metrics">
+      <div><dt>개인 등록 이슈</dt><dd>2,062<small>건</small></dd></div>
+      <div><dt>집계 기간</dt><dd>994<small>일</small></dd></div>
+    </dl>
+    <p>Jira 개인 대시보드에서 버그 유형으로 등록한 2,061건과 고객의 소리(VOC) 1건을 합산했습니다. 중복과 결함 아님 등 모든 처리 분류를 포함합니다.</p>
+    <table class="issue-table">
+      <caption>처리 분류별 건수와 전체 등록 이슈 대비 비중</caption>
+      <thead><tr><th scope="col">처리 분류</th><th scope="col">건수</th><th scope="col">비중</th></tr></thead>
+      <tbody>
+            <tr>
+              <th scope="row">완료<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:28.6"></span></span></th>
+              <td>589</td><td>28.6%</td>
+            </tr>
+            <tr>
+              <th scope="row">Resolved<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:22.1"></span></span></th>
+              <td>456</td><td>22.1%</td>
+            </tr>
+            <tr>
+              <th scope="row">Closed<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:10.7"></span></span></th>
+              <td>220</td><td>10.7%</td>
+            </tr>
+            <tr>
+              <th scope="row">Not a Bug<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:10.6"></span></span></th>
+              <td>218</td><td>10.6%</td>
+            </tr>
+            <tr>
+              <th scope="row">재현 불가<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:8.5"></span></span></th>
+              <td>175</td><td>8.5%</td>
+            </tr>
+            <tr>
+              <th scope="row">Won’t Do<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:6.5"></span></span></th>
+              <td>133</td><td>6.5%</td>
+            </tr>
+            <tr>
+              <th scope="row">중복(복제)<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:4.1"></span></span></th>
+              <td>85</td><td>4.1%</td>
+            </tr>
+            <tr>
+              <th scope="row">Will Do<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:1.9"></span></span></th>
+              <td>39</td><td>1.9%</td>
+            </tr>
+            <tr>
+              <th scope="row">Close SPEC<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:1.6"></span></span></th>
+              <td>34</td><td>1.6%</td>
+            </tr>
+            <tr>
+              <th scope="row">ETC<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:1.3"></span></span></th>
+              <td>26</td><td>1.3%</td>
+            </tr>
+            <tr>
+              <th scope="row">기타<span class="issue-track" aria-hidden="true"><span class="issue-bar" style="--issue-share:4.2"></span></span></th>
+              <td>87</td><td>4.2%</td>
+            </tr>
+      </tbody>
+      <tfoot><tr><th scope="row">합계</th><td>2,062</td><td>100%</td></tr></tfoot>
+    </table>
+    <p class="scope-note">대시보드 조회 시점의 최근 994일 기준입니다. 월평균은 총 등록 건수를 994일로 나누고 한 달 평균 일수(365일 ÷ 12)를 곱해 반올림했습니다. 각 비율은 소수점 첫째 자리로 반올림했습니다.</p>
+  </div>
+</dialog>
+<dialog id="case-connected" aria-labelledby="label-connected" closedby="any">
+  <div class="dialog-bar">
+    <h2 id="label-connected">한국·유럽 앱 검증 기록</h2>
+    <form method="dialog"><button type="submit" autofocus>닫기 <span aria-hidden="true">×</span></button></form>
+  </div>
+  <div class="dialog-body" tabindex="0">
+    <h3>Kia One App 검증 기록</h3><article class="case-feature" aria-labelledby="owner-push-title">
           <div>
             <p class="micro-head">고객 이슈 재현·수정 후 확인</p>
             <h3 id="owner-push-title">차주 변경 후 푸시 재검증</h3>
@@ -673,7 +657,8 @@
 // Count employed calendar months inclusively in Korea. Leadership overlaps QA.
 function experienceAt(year, month) {
   const since = (y,m) => Math.max(0,(year-y)*12+month-m+1);
-  return {total:24+since(2024,4),lead:since(2025,5)};
+  const qa = since(2024,4);
+  return {total:24+qa,qa,lead:since(2025,5)};
 }
 const todayKorea = new Date(Date.now() + 9*3600000);
 const year = todayKorea.getUTCFullYear();
