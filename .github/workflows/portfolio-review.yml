@@ -1,0 +1,38 @@
+name: Portfolio browser QA
+on:
+  push:
+    branches: ['portfolio/qa-interactions-1229-checks']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Prepare isolated test fixtures
+        run: |
+          git show 889a1a69b76ac70297e9e6af97d40f90a5dcfbfd:index.html | sed 's/overview.css?v=8/before-overview.css?v=8/' > before-index.html
+          git show 889a1a69b76ac70297e9e6af97d40f90a5dcfbfd:overview.css > before-overview.css
+          npm install --prefix .qa --no-audit --no-fund --ignore-scripts playwright-core@1.56.1
+          if ! fc-list :lang=ko | grep -q .; then
+            mkdir -p "$HOME/.local/share/fonts"
+            cd .qa
+            apt-get download fonts-nanum || apt-get download fonts-noto-cjk || true
+            if ls *.deb >/dev/null 2>&1; then
+              dpkg-deb -x ./*.deb fonts
+              cp -r fonts/usr/share/fonts/* "$HOME/.local/share/fonts/"
+              fc-cache -f
+            fi
+          fi
+      - name: Run desktop and mobile regression checks
+        run: node .qa/browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-review
+          path: results/
+          retention-days: 14
