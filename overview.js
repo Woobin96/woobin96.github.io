@@ -115,6 +115,7 @@ const observer = window.IntersectionObserver && new IntersectionObserver(entries
   for (const { target, isIntersecting } of entries) {
     if (!isIntersecting || target.closest('dialog:not([open])')) continue;
     observer.unobserve(target);
+    target.classList.remove('prepare-enter');
     if (motion.matches) continue;
     if (groups.has(target)) {
       running.set(target, now);
@@ -139,13 +140,17 @@ if (observer && !motion.matches) {
       child.style.setProperty('--delay', Math.min(index, 3) * 75 + 'ms');
     });
   }
-  for (const el of main.querySelectorAll('section:not(.hero), .stagger > *')) {
-    if (el.getBoundingClientRect().top >= innerHeight) observer.observe(el);
+  const candidates = main.querySelectorAll('section:not(.hero), .stagger > *');
+  const belowFold = Array.from(candidates).filter(el => el.getBoundingClientRect().top >= innerHeight);
+  for (const el of belowFold) {
+    el.classList.add('prepare-enter');
+    observer.observe(el);
   }
   prepare(main);
 }
 function settle() {
   observer?.disconnect();
+  document.querySelectorAll('.prepare-enter').forEach(el => el.classList.remove('prepare-enter'));
   finish(document);
 }
 motion.addEventListener('change', () => { if (motion.matches) settle(); });
