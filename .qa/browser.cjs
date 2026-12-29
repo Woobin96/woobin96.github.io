@@ -22,7 +22,7 @@ try {
   const key=k=>p.keyboard.press(k);
   const shot=async name=>{
     const jpeg = await p.screenshot({path:'results/'+name+'.jpg',quality:80});
-    if (['before-1280','before-390','after-1280','after-390','cases-1280','jira-360','tools-390','tools-1280','career-1280','jira-390'].includes(name)) {
+    if (['before-1280','before-390','after-1280','after-390','cases-1280','jira-360','tools-390','tools-1280','career-1280','lead-1280','cases-390'].includes(name)) {
       for(const part of jpeg.toString('base64').match(/.{1,6000}/g))console.log('SCREEN '+name+' '+part);
     }
   };
@@ -73,7 +73,15 @@ try {
       await settle();
       check('reveal-'+width,reveal>0,reveal);
       await shot('career-'+width);
-      await nav('connected');await settle();
+      if(width===1280) {
+        await nav('leadership');
+        await p.waitForFunction(()=>document.querySelector('.lead-summary .digits').textContent==='5');
+        await shot('lead-1280');
+      }
+      await nav('connected');
+      await p.waitForFunction(()=>document.querySelector('#connected article.entered'));
+      await settle();
+      check('case-visible-'+width,await p.locator('#connected article').first().evaluate(el=>getComputedStyle(el).opacity==='1'&&getComputedStyle(el.closest('section')).opacity==='1'));
       await shot('cases-'+width);
       const progress=await p.evaluate(()=>[document.querySelector('.reading-progress').getBoundingClientRect().width/document.querySelector('header').clientWidth,window.scrollY/(document.documentElement.scrollHeight-innerHeight),document.querySelector('[aria-current]')?.hash]);
       check('nav-progress-'+width,Math.abs(progress[0]-progress[1])<.005&&progress[2]==='#connected',progress);
@@ -152,7 +160,11 @@ try {
     }
     check('images-'+width,await p.evaluate(()=>[...document.images].every(img=>img.complete&&img.naturalWidth>0)));
   }
+  await p.setViewportSize({width:1280,height:800});
+  await p.goto(root);
   await p.emulateMedia({reducedMotion:'reduce'});
+  await p.waitForFunction(()=>!document.querySelector('.prepare-enter'));
+  check('end-motion-early',(await digits()).at(-1)==='2,062');
   await p.goto(root);
   check('reduced-motion',(await digits()).at(-1)==='2,062');
   await nav('ai');
@@ -162,6 +174,14 @@ try {
   await closePanel('esc');
   check('legacy',p.url()===root+'#connected',p.url());
   check('console',!errors.length,errors);
+  const touch=await browser.newPage({hasTouch:true,isMobile:true,viewport:{width:390,height:844}});
+  await touch.goto(root);
+  await touch.locator('nav a[href="#ai"]').tap();
+  await touch.locator('.tool-preview').first().tap();
+  await touch.locator('#case-zoom[open] img').evaluate(el=>el.decode());
+  await touch.locator('#case-zoom .dialog-bar button').tap();
+  check('mobile-touch',await touch.locator('dialog[open]').count()===0);
+  await touch.close();
 }finally{await close()}
 if(failures.length)throw Error(failures.join(', '));
 })().catch(e=>{console.error(e);process.exitCode=1});

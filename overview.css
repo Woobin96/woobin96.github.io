@@ -287,10 +287,10 @@ footer a[download]{color:var(--accent);font-weight:700}
 .digits{display:inline-block;text-align:right;letter-spacing:0}
 .stats b>span{margin-left:3px}
 .stats b>i:first-child .digits{text-align:left}
-.stats b>i:nth-child(3) .digits{margin-left:-.35ch}
+.stats b>i:nth-child(3) .digits{margin-left:-.48ch}
 .stats div{display:flex;flex-direction:column;justify-content:flex-end;gap:3px}
 .timeline{position:relative;padding-left:26px}
-.timeline:before{content:"";position:absolute;left:5px;top:34px;bottom:28px;width:1px;background:#56565b}
+.timeline .row:not(:last-child):after{content:"";position:absolute;left:-21px;top:43px;height:calc(100% - 10px);width:1px;background:#56565b}
 .timeline .row{position:relative}
 .timeline .row:before{content:"";position:absolute;left:-26px;top:31px;width:8px;height:8px;background:#101113;border:2px solid var(--accent);border-radius:50%}
 .timeline .row:last-child:before{background:var(--accent)}
@@ -346,6 +346,7 @@ html:has(dialog[open]){overscroll-behavior:none}
   }
 }
 @media(prefers-reduced-motion:no-preference){
+  .prepare-enter:not(:focus-within){opacity:0}
   .entered{animation:enter 480ms cubic-bezier(.22,.75,.3,1) var(--delay,0ms) backwards}
   .timeline .entered:before{animation:node-on 450ms ease-out var(--delay,0ms) backwards}
   .showcase article,.cert,#tools article{transition:transform .18s ease,box-shadow .18s}
@@ -371,6 +372,7 @@ html:has(dialog[open]){overscroll-behavior:none}
   .showcase article{padding:18px 14px}
   .studies h3{min-height:0}
   .timeline .row:before{top:27px}
+  .timeline .row:not(:last-child):after{top:39px}
   .log-summary{grid-template-columns:repeat(3,1fr);gap:15px 6px}
   .log-summary>div:first-child{grid-column:1/-1}
   .log-summary>div:not(:first-child){padding-left:12px;font-size:12px}
@@ -398,4 +400,4 @@ html:has(dialog[open]){overscroll-behavior:none}
   .log-summary strong{font-size:22px}
   #case-jira .metrics dd{font-size:21px}
 }
-@media print{.entered{animation:none}.digits{color:#222}}
+@media print{.prepare-enter{opacity:1!important}.entered{animation:none}.digits{color:#222}}
