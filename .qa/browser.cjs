@@ -20,7 +20,12 @@ try {
   const role=(type,name)=>p.getByRole(type,{name,exact:true});
   const nav=target=>p.locator('nav a[href="#'+target+'"]').click();
   const key=k=>p.keyboard.press(k);
-  const shot=async name=>{await p.screenshot({path:'results/'+name+'.jpg',quality:86})};
+  const shot=async name=>{
+    const jpeg = await p.screenshot({path:'results/'+name+'.jpg',quality:80});
+    if (['before-1280','before-390','after-1280','after-390','cases-1280','jira-360','tools-390','tools-1280','career-1280','jira-390'].includes(name)) {
+      for(const part of jpeg.toString('base64').match(/.{1,6000}/g))console.log('SCREEN '+name+' '+part);
+    }
+  };
   const digits=()=>p.locator('.stats .digits').allTextContents();
   const settle=()=>p.waitForFunction(()=>document.getAnimations().every(a=>a.playState!=='running'||a.timeline!==document.timeline));
   const card=selector=>p.locator(selector).first();
@@ -63,6 +68,7 @@ try {
     if([1280,390,360,768].includes(width))await shot('after-'+width);
     if([1280,390].includes(width)){
       await nav('career');
+      await p.waitForFunction(()=>document.querySelector('#career .row.entered'));
       const reveal=await p.evaluate(()=>document.getAnimations().filter(a=>a.animationName==='enter').length);
       await settle();
       check('reveal-'+width,reveal>0,reveal);
@@ -90,6 +96,7 @@ try {
   await first.click({position:{x:40,y:51}});
   check('card',p.url().endsWith('#connected'));
   await nav('top');
+  await p.locator('nav .brand').focus();
   await p.keyboard.press('Tab');
   check('keyboard',await p.evaluate(()=>document.activeElement.hash==='#achievements'));
   for(const loc of await p.locator('a[download]').all()){
